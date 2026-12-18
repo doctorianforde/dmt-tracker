@@ -2,7 +2,7 @@
 
 The plan is in [plan.md](plan.md). Update this file whenever a task is finished.
 
-_Last updated: 2026-10-19_
+_Last updated: 2026-12-18_
 
 ## Pick up here (next session)
 
@@ -22,6 +22,14 @@ _Last updated: 2026-10-19_
 ### Live data, as of 2026-10-19
 - **Staff:** two accounts, both **Lecturers**: Dr. Varachhia and "Test Supervisor" (a test account). There are no Supervisor accounts yet.
 - **Cases:** 7. Darrin Clement's (case `3`) is submitted, at the supervisor stage, with Dr. Varachhia as supervisor. The other six are drafts (`pending`) that the students haven't submitted.
+
+## Security updates (2026-12-18)
+- [x] `npm audit` found 34 known vulnerabilities (3 critical). Now 0.
+- [x] `next` 16.2.9 → 16.5.3 (`npm audit fix`), `firebase` 10.14 → 13.5.1 (major; no code changes needed), plus transitive fixes.
+- [x] `tsc`, lint, 102 unit tests, `next build` and 66 rules tests all pass on the new versions.
+
+## Data fix (2026-12-18)
+- [x] Dr. Sammy signed up as "Rebecca Sammy"; renamed to **Ian Sammy** in Auth, their profile, the staff directory, Jesiah Andrews' profile and case `JSA-2026-007`. Access-log entries keep the old name. Dr. Sammy is a Lecturer (full access), as intended.
 
 ## Bug reports (2026-10-19, deployed)
 - [x] **Report a bug** button (🐞) in the top bar for every signed-in user, also in the profile menu (`components/BugReportForm.tsx`, `components/Navbar.tsx`).

@@ -6,13 +6,13 @@ _Last updated: 2026-12-18_
 
 ## Pick up here (next session)
 
-1. **Fix Vercel auto-deploy.** Pushes to `main` on 2026-10-19 (`c8b1353`, `4775dc6`) did **not** trigger a Vercel deploy; production was deployed by hand. Check Vercel → Project → Settings → Git: the repo `doctorianforde/dmt-tracker` should be connected and `main` should be the production branch. Reconnect GitHub if needed. Until then, check each push actually deployed (Vercel → Deployments, the commit SHA must match).
+1. **Vercel auto-deploy is working again.** The push of `19b88b5` on 2026-12-18 deployed on its own. Still check each push deployed (Vercel → Deployments, the commit SHA must match).
 2. **Watch out:** "Redeploy" in Vercel rebuilds the *same* commit as the deployment you click on, not the latest one.
 3. Then the open items under **To do** at the bottom.
 
 ## Current status
 
-- **Live:** https://vis-tracker.vercel.app, deploying commit `4775dc6` (2026-10-19).
+- **Live:** https://vis-tracker.vercel.app, deploying commit `19b88b5` (2026-12-18).
 - **Unit and component tests:** 102 passing, in 12 files (`npm test`).
 - **Firestore rules tests:** 66 passing on the emulator (`npm run test:rules`, needs Java 21: `PATH=/opt/homebrew/opt/openjdk@21/bin:$PATH npm run test:rules`; the default `java` on this Mac is 17).
 - **Build and checks:** `tsc`, `eslint` and `next build` are clean.
@@ -111,7 +111,7 @@ _Last updated: 2026-12-18_
 
 ## To do
 
-- [ ] **Fix Vercel auto-deploy from GitHub** (see **Pick up here**).
+- [x] Vercel auto-deploy from GitHub is working again (2026-12-18).
 - [ ] Revoke the old service-account key in Google Cloud Console (IAM → Service Accounts → Keys). The local copies are deleted, but the key is still valid until it's revoked.
 - [ ] Rotate the test passwords, or delete the test accounts before delivery. This includes the "Test Supervisor" Lecturer account on production.
 - [ ] Optional: let the Lecturer approve drafts too (currently only submitted cases can be approved).
